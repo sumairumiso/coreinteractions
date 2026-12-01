@@ -39,17 +39,18 @@
         // Use h, m or s. Change colors, fonts, sizes, images, text...
         if (h < 12) {
             // morning
-            document.body.style.backgroundColor = 'white';
-            document.body.style.color = 'black';
+            document.body.style.backgroundColor = 'skyBlue';
+            document.body.style.color = 'yellow';
             document.body.style.fontStyle = 'initial';
         } else if (h < 18) {
             // afternoon
-            document.body.style.backgroundColor = 'black';
-            document.body.style.color = 'cadetBlue';
+            document.body.style.backgroundColor = 'oldLace';
+            document.body.style.color = 'orange';
             document.body.style.fontStyle = 'initial';
+            document.body.style.a
         } else {
             // evening and night
-            document.body.style.color = 'cadetBlue';
+            document.body.style.color = 'mightnightBlue';
             document.body.style.textShadow = '3px 5px 10px lightslategray';
         }
     }
@@ -62,10 +63,10 @@
 			div.style.position = "absolute";
 			div.style.left = Math.random() * 100 + "%";
 			div.style.top = Math.random() * 100 + "%";
-			div.style.width = size + "px";
-			div.style.height = size + "px";
-			div.style.borderRadius = "50%";
-			div.style.backgroundColor = "white";
+			div.style.width = 50 + "px";
+			div.style.height = 50 + "px";
+			div.style.borderRadius = "20px 20px";
+			div.style.backgroundColor = "PowderBlue";
 			container.appendChild(div);
 		}
 

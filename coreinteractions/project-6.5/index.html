@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 6.5</title>
+</head>
+<body>
+    <main></main>
+    <!-- <button id="coffeeButton"> 
+    <img src="https://marketplace.canva.com/NW0Pg/MAG1elNW0Pg/1/tl/canva-steaming-cup-of-coffee-icon-representing-a-warm-beverage-and-comfort.-MAG1elNW0Pg.png"" alt="coffee" width="50px">
+  </button> -->
+
+  <script>
+      var coffee = [
+        "americano",
+        "mocha",
+        "espresso",
+        "latte",
+        "einsapnner",
+        "flat white",
+        "affogato"
+      ]
+
+      var mainContent = document.querySelector("main")
+      // var changeButton = document.querySelector("#coffeeButton")
+
+      function displayName(coffeeName) {
+        mainContent.textContent = "I reccommend a " + coffeeName;
+      }
+
+      var randomCoffeeRecc = Math.floor(Math.random() * coffee.length)
+      var randomCoffee = coffee[randomCoffeeRecc]
+
+      displayName(randomCoffee)
+
+      // changeButton.addEventListener("click", function() {
+      //     var randomCoffeeRecc = Math.floor(Math.random() * coffee.length)
+      //     var randomCoffee = coffee[randomCoffeeRecc]
+      //   displayName(randomCoffee);
+      // });
+
+      for (var i=0; i < coffee.length; i++) {
+        var coffee = document.createElement("span");
+        coffee.id = coffee[i];
+        coffee.classList.add("name");
+        coffee.textContent = "I reccommend a " + coffeeName;
+      }
+
+  </script>
+</body>
+</html>

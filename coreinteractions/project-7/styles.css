@@ -1,0 +1,23 @@
+.meows {
+  width:5rem;
+  height:10rem;
+  background-color:antiquewhite;
+
+}
+
+body {
+  margin:0px;
+  padding:10px;
+}
+
+button {
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+}
+/* #keyboard {
+  width:10rem;
+  height:3rem;
+  color:lightsalmon;
+  display:block;
+} */

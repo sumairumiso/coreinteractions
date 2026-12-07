@@ -13,49 +13,46 @@
 </head>
 <body>
     <main></main>
-    <!-- <button id="coffeeButton"> 
-    <img src="https://marketplace.canva.com/NW0Pg/MAG1elNW0Pg/1/tl/canva-steaming-cup-of-coffee-icon-representing-a-warm-beverage-and-comfort.-MAG1elNW0Pg.png"" alt="coffee" width="50px">
-  </button> -->
+    <div id="keyboard"></div>
 
   <script>
-      var coffee = [
-        "americano",
-        "mocha",
-        "espresso",
-        "latte",
-        "einsapnner",
-        "flat white",
-        "affogato"
+      var keys = [
+        "meow1",
+        "meow2",
+        "meow3",
+        "meow4",
+        "meow5",
+        "meow6",
+        "meow7",
+        "meow8"
       ]
 
       var mainContent = document.querySelector("main")
 
-      function displayName(coffeeName) {
-        mainContent.textContent = "I reccommend a " + coffeeName;
-      }
 
-      var randomCoffeeRecc = Math.floor(Math.random() * coffee.length)
-      var randomCoffee = coffee[randomCoffeeRecc]
 
-      displayName(randomCoffee)
+      // var keyboard = document.getElementById("keyboard");
+      // keyboard.style.width = "400px";
+      // keyboard.style.height = "400px";
 
   // FOR LOOP
-      // for (var i=0; i < coffee.length; i++) {
-      //   var coffee = document.createElement("span");
-      //   coffee.id = coffee[i];
-      //   coffee.classList.add("name");
-      //   coffee.textContent = "I reccommend a " + coffeeName;
-      // }
+      for (let i = 0; i < keys.length; i++) {
 
+        let key = document.createElement("button");
+        key.id = keys[i];
+        key.classList.add("meows");
+        
 
+        let audio = new Audio("audio/" + keys[i]+ ".m4a");
 
-  
-      var audio = new Audio("audio/key.m4a");
-
-      keys[i].addEventListener("click", function() {
+      key.addEventListener("click", function() {
         audio.play();
+     });
 
-  })
+     document.body.appendChild(key);
+   }
+
+
 
   </script>
 </body>

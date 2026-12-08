@@ -13,7 +13,6 @@
 </head>
 <body>
     <main></main>
-    <div id="keyboard"></div>
 
   <script>
       var keys = [
@@ -25,15 +24,30 @@
         "meow6",
         "meow7",
         "meow8"
-      ]
+      ];
 
       var mainContent = document.querySelector("main")
 
 
+      var divTag = document.createElement("div"); {
+        divTag.classList.add("keyboard-container")
+      };
 
-      // var keyboard = document.getElementById("keyboard");
-      // keyboard.style.width = "400px";
-      // keyboard.style.height = "400px";
+      var catEar1 = document.createElement("div"); {
+        catEar1.classList.add("cat-ear1")
+      }
+
+      var catEar2 = document.createElement("div"); {
+        catEar2.classList.add("cat-ear2");
+      }
+
+      var ears = document.createElement("div"); {
+        ears.classList.add("catEars");
+      }
+      
+      var keyboard = document.createElement("div"); {
+        keyboard.classList.add("keyboard");
+      };
 
   // FOR LOOP
       for (let i = 0; i < keys.length; i++) {
@@ -49,7 +63,18 @@
         audio.play();
      });
 
-     document.body.appendChild(key);
+    //  ADD KEYS TO KEYBOARD TAG
+     keyboard.appendChild(key);
+
+    //  ADD KEYBOARD TAG TO KEYBOARD CONTAINER TAG
+     divTag.appendChild(keyboard);
+
+     ears.appendChild(catEar1);
+     ears.appendChild(catEar2);
+     divTag.appendChild(ears);
+
+    //  ADD DIV TAG TO HTML
+     document.body.appendChild(divTag);
    }
 
 
